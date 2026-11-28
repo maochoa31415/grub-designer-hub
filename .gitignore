@@ -1,0 +1,23 @@
+# Raw screen recordings (kept locally, converted to optimized GIFs in assets/)
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Temporary conversion artifacts
+*.palette.png
+*.tmp
+
+# Release binaries (distributed via GitHub Releases, never committed to Git)
+*.AppImage
+*.deb
+*.exe
+*.dmg
+*.zip
+*.blockmap
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

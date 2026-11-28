@@ -1,0 +1,47 @@
+name: Feature Request
+description: Suggest a new feature, widget, or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make Grub Designer even better? Share the problem it solves and how you envision it working.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area
+      options:
+        - Canvas & Visual Editor
+        - GRUB 2 Emulator
+        - Export & PF2 Font Converter
+        - UI / UX & Themes
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What limitation or workflow friction are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature or behavior you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (optional)
+      description: Mockups, examples of GRUB themes, or references.
+    validations:
+      required: false

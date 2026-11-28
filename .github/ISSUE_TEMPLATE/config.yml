@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Documentation & Guides
+    url: https://grubdesigner.dev
+    about: Browse setup guides, GRUB 2 theme format docs, and FAQs before opening an issue.
+  - name: Direct Email Support
+    url: mailto:maochoa31415@gmail.com
+    about: Contact the author directly for private inquiries or feedback.

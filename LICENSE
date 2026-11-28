@@ -1,0 +1,39 @@
+# Grub Designer — Freeware End-User License Agreement (EULA)
+
+Copyright (c) 2026 Grub Designer Author (maochoa31415). All rights reserved.
+
+1. Grant of License
+Grub Designer is provided as closed-source freeware. You are granted a
+non-exclusive, royalty-free, worldwide license to download, install, and use
+the Grub Designer application for both personal and commercial purposes at no
+cost.
+
+2. Ownership of User-Created Content
+All GRUB 2 themes, `theme.txt` configurations, exported packages, fonts, and
+visual assets that you create or export using Grub Designer belong 100% to you.
+You may use, share, license, or sell your exported themes without restriction
+or attribution requirements.
+
+3. Restrictions
+Except as expressly permitted by applicable law, you may not:
+
+- Redistribute, mirror, bundle, or resell the Grub Designer binaries for
+    commercial gain without prior written permission from the author.
+- Reverse engineer, decompile, disassemble, or attempt to extract the source
+    code of the application binaries.
+- Remove or alter copyright, trademark, or legal notices contained in the
+    software or its documentation.
+
+1. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE OR GENERATED BOOTLOADER CONFIGURATIONS.
+
+Always test GRUB 2 themes safely and keep a bootable recovery option before
+modifying system bootloader files.
+
+1. Third-Party Trademark Notice
+GNU GRUB is a project and trademark of the Free Software Foundation (FSF).
+Grub Designer is not affiliated with FSF.
