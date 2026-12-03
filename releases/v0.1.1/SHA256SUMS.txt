@@ -1,0 +1,5 @@
+bbfde497a8654bc3e29d4b7a5784cdc2d4563ef14004a50e0b59fc9fbb3a60ab  Grub Designer-0.1.1.AppImage
+fba91ec7351b80836c1db8eecaddbdcfb4bf83cbdea1a95c2430d38df9be8424  grub-designer_0.1.1_amd64.deb
+33e79a58b9591293bf622cadc65918094c01e03977470a905dca1da05c33148f  Grub Designer Setup 0.1.1.exe
+25fe7a150ab642cc9693742a556e15a58fbfe8b08788fe8517e05479dacd3db2  Grub Designer 0.1.1.exe
+14b94417331f72fe7703fe35c82f6ae994c8f951f3f494c24c4fad4ad14f128d  Grub Designer-0.1.1-mac.zip

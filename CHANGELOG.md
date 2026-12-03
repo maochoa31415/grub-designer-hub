@@ -5,6 +5,13 @@ All notable changes to **Grub Designer** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-03
+
+### Fixed
+- **Terminal Emulator 9-Slice Rendering:** Removed the extra outer rectangular CSS drop shadow when a 9-slice `terminal-box` is loaded so only the theme's native border slices render.
+- **Terminal Emulator Viewport Background:** Filled the inner `gfxterm` terminal viewport with solid black (`#000000`) inside the 9-slice padding to match real GRUB 2 output.
+- **Terminal Emulator Cursor:** Changed the terminal cursor from a solid block to a blinking underscore (`_`) matching real GRUB 2 prompts.
+
 ## [0.1.0] - 2026-11-28
 
 ### Added
