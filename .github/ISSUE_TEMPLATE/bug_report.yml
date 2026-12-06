@@ -22,6 +22,7 @@ body:
     attributes:
       label: Operating System & Package Format
       options:
+        - Linux (Snap)
         - Linux (.AppImage)
         - Linux (.deb)
         - Windows (NSIS Installer .exe)

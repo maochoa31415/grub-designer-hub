@@ -63,11 +63,19 @@ Baixe os binários oficiais em [**GitHub Releases (`v0.1.1`)**](https://github.c
 
 | Plataforma | Pacote | Arquitetura | Checksums |
 | :--- | :--- | :--- | :--- |
-| **Linux** | `Grub Designer-0.1.1.AppImage` / `grub-designer_0.1.1_amd64.deb` | `x86_64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
+| **Linux** | `Snap Store` / `Grub Designer-0.1.1.AppImage` / `grub-designer_0.1.1_amd64.deb` | `x86_64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
 | **Windows** | `Grub Designer Setup 0.1.1.exe` (Instalador) / `Grub Designer 0.1.1.exe` (Portátil) | `x64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
 | **macOS** | `Grub Designer-0.1.1-mac.zip` | `x64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
 
 ### Linux
+
+**Snap Store (Ubuntu / distros com Snap):**
+```bash
+sudo snap install grub-designer
+grub-designer
+```
+
+Também disponível na [Snap Store](https://snapcraft.io/grub-designer). Para desinstalar: `sudo snap remove grub-designer`.
 
 **AppImage (Universal):**
 ```bash
