@@ -59,13 +59,13 @@
 
 ## Download e Instalação
 
-Baixe os binários oficiais em [**GitHub Releases (`v0.1.1`)**](https://github.com/maochoa31415/grub-designer-hub/releases/latest).
+Baixe os binários oficiais em [**GitHub Releases (`v0.1.2`)**](https://github.com/maochoa31415/grub-designer-hub/releases/latest).
 
 | Plataforma | Pacote | Arquitetura | Checksums |
 | :--- | :--- | :--- | :--- |
-| **Linux** | `Snap Store` / `Grub Designer-0.1.1.AppImage` / `grub-designer_0.1.1_amd64.deb` | `x86_64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
-| **Windows** | `Grub Designer Setup 0.1.1.exe` (Instalador) / `Grub Designer 0.1.1.exe` (Portátil) | `x64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
-| **macOS** | `Grub Designer-0.1.1-mac.zip` | `x64` | [SHA256SUMS.txt](releases/v0.1.1/SHA256SUMS.txt) |
+| **Linux** | `Snap Store` / `Grub Designer-0.1.2.AppImage` / `grub-designer_0.1.2_amd64.deb` | `x86_64` | [SHA256SUMS.txt](releases/v0.1.2/SHA256SUMS.txt) |
+| **Windows** | `Grub Designer Setup 0.1.2.exe` (Instalador) / `Grub Designer 0.1.2.exe` (Portátil) | `x64` | [SHA256SUMS.txt](releases/v0.1.2/SHA256SUMS.txt) |
+| **macOS** | `Grub Designer-0.1.2-mac.zip` | `x64` | [SHA256SUMS.txt](releases/v0.1.2/SHA256SUMS.txt) |
 
 ### Linux
 
@@ -79,13 +79,13 @@ Também disponível na [Snap Store](https://snapcraft.io/grub-designer). Para de
 
 **AppImage (Universal):**
 ```bash
-chmod +x "Grub Designer-0.1.1.AppImage"
-./"Grub Designer-0.1.1.AppImage"
+chmod +x "Grub Designer-0.1.2.AppImage"
+./"Grub Designer-0.1.2.AppImage"
 ```
 
 **Debian / Ubuntu (`.deb`):**
 ```bash
-sudo apt install ./grub-designer_0.1.1_amd64.deb
+sudo apt install ./grub-designer_0.1.2_amd64.deb
 grub-designer
 ```
 
@@ -96,14 +96,14 @@ sudo apt remove --purge grub-designer
 
 ### Windows
 
-- **Instalador:** Execute `Grub Designer Setup 0.1.1.exe` para instalar com atalhos no Menu Iniciar e desinstalador.
-- **Portátil:** Execute `Grub Designer 0.1.1.exe` diretamente sem instalação.
+- **Instalador:** Execute `Grub Designer Setup 0.1.2.exe` para instalar com atalhos no Menu Iniciar e desinstalador.
+- **Portátil:** Execute `Grub Designer 0.1.2.exe` diretamente sem instalação.
 
 > **Nota:** Como esta versão ainda não possui certificado EV comercial, o Windows SmartScreen pode exibir um aviso na primeira execução. Verifique o checksum SHA-256 e clique em **Mais informações → Executar assim mesmo**.
 
 ### macOS
 
-1. Extraia `Grub Designer-0.1.1-mac.zip`.
+1. Extraia `Grub Designer-0.1.2-mac.zip`.
 2. Mova `Grub Designer.app` para `/Applications`.
 
 > **Nota:** Como esta compilação ainda não é notarizada pela Apple, clique com o botão direito em `Grub Designer.app` e selecione **Abrir**, ou execute:
@@ -123,7 +123,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash "Grub Designer Setup 0.1.1.exe" -Algorithm SHA256
+Get-FileHash "Grub Designer Setup 0.1.2.exe" -Algorithm SHA256
 ```
 
 ---
