@@ -85,6 +85,27 @@ env -u DISPLAY XDG_RUNTIME_DIR=/run/user/$(id -u) \
 
 在普通 X11 桌面上直接 `./result/bin/grub-designer` 即可（自动走 x11）。
 
+## 快速启动（推荐）
+
+本分支提供了一个一键启动脚本 `run-grub-designer.sh`，会自动判断当前是 X11 还是
+Wayland 会话并选用正确的后端。构建完成后，下次启动只需：
+
+```bash
+cd grub-designer-hub
+./run-grub-designer.sh
+```
+
+脚本会自动检测 `$DISPLAY` 对应的 X11 socket 是否可用，不可用时自动切到 Wayland
+后端，因此无需记忆那串参数。构建产物本身也可直接运行：
+
+```bash
+./result/bin/grub-designer          # X11 桌面
+./result/bin/grub-designer --ozone-platform=wayland   # 纯 Wayland 桌面
+```
+
+> 注意：`nix build` 生成的 `result` 软链接指向 Nix store，重启后依然有效，
+> 无需重新构建。只有当你切换了 flake.nix 或清理了 store 时才需要重新 build。
+
 ## 备注
 
 - 构建产物位于 `result/bin/grub-designer`（`nix build` 后生成的软链接）。
