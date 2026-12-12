@@ -98,6 +98,23 @@ To uninstall the `.deb` package:
 sudo apt remove --purge grub-designer
 ```
 
+**NixOS (via Nix flake):**
+
+This repository's [`dev-nix` branch](https://github.com/maochoa31415/grub-designer-hub/tree/dev-nix) ships a Nix flake that packages the AppImage as a Nix derivation (FHS sandbox), so it runs on NixOS. As the app is closed-source freeware, it is packaged rather than built from source.
+
+```bash
+git clone --branch dev-nix https://github.com/maochoa31415/grub-designer-hub.git
+cd grub-designer-hub
+
+# Build (unfree software must be allowed explicitly)
+NIXPKGS_ALLOW_UNFREE=1 nix build .#grub-designer --impure
+
+# Launch with the one-click script (auto-detects X11 / Wayland)
+./nix-run-grub-designer.sh
+```
+
+If GitHub Releases is unreachable, point the flake at a locally verified AppImage with `GRUB_DESIGNER_APPIMAGE=/path/to/Grub.Designer-0.1.2.AppImage`. See [NIXOS.md](NIXOS.md) for full details (in Chinese), including local nixpkgs overrides and display-session notes.
+
 ### Windows
 
 - **Installer:** Run `Grub Designer Setup 0.1.2.exe` to install with Start Menu shortcuts and uninstaller.
