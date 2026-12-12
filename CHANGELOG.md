@@ -5,6 +5,11 @@ All notable changes to **Grub Designer** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.3] - 2026-12-12
+
+### Added
+- **Simplified Chinese (`zh-CN` / 简体中文) UI Localization:** Added a complete Simplified Chinese message catalog across the entire studio interface, Preferences language selector, and automatic system locale detection for `zh` / `zh-CN` environments.
+
 ## [0.1.2] - 2026-12-10
 
 ### Fixed

@@ -1,0 +1,5 @@
+56a7f4bb73f1020169024bde757b3272ce9bf30dec99e986b537e28c807c5875  Grub Designer-0.1.3.AppImage
+6ea408797688fbc9260311035a45f3fd6aac7aae08f086204c7fb39daaced154  grub-designer_0.1.3_amd64.deb
+63eeefcf116937320d361d75866f45016bf42f500ade6e36547558ffdadabf5d  Grub Designer Setup 0.1.3.exe
+858aa1d527f2c67401b82254cc30dd85f91fb9149bcbe596d82b0e185dcb8f7a  Grub Designer 0.1.3.exe
+e9dda4443b89adf4ff4efa48af66474afba8f98e2becb7643041836bd4cd13ad  Grub Designer-0.1.3-mac.zip
