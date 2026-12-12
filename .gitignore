@@ -21,3 +21,8 @@
 Thumbs.db
 .vscode/
 .idea/
+
+# Nix build output & local runtime artifacts (dev-nix branch)
+result
+.grub-*.log
+.grub-userdata/
