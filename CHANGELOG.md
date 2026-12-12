@@ -5,6 +5,11 @@ All notable changes to **Grub Designer** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.4] - 2026-12-12
+
+### Fixed
+- **Label Manual Width Resizing (`hasManualWidth`):** Fixed `NodeTransformService.sanitizeTransformPatch()` and `syncLabelDimensions()`, as well as `UpdatePropertyCommand` and `UpdateNodeIdCommand`, so `label` widgets with manual width enabled can be resized via canvas handles or the inspector and retain their manual width across position, text, font, and `id` edits.
+
 ## [0.1.3] - 2026-12-12
 
 ### Added
