@@ -5,6 +5,12 @@ All notable changes to **Grub Designer** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.5] - 2026-12-23
+
+### Fixed
+- **Default Resolution Preference on Startup & New Projects (#4):** Applied the configured `Default Resolution` (`1080p`, `720p`, `4k`, `xga`) and matching default project name (`Untitled_Theme_720p`, `Untitled_Theme_4K`, `Untitled_Theme_XGA`, `Untitled_Theme_1080p`) on startup and in the New Project modal, and added `3840x2160 4K` to the viewport presets.
+- **PF2 Converter Internal Font Name Variables (#5):** Added `{family}`, `{style}`, and `{size}` variable interpolation (preserving original case) to `Internal Font Name` in the PF2 Font Converter so multi-size batches produce distinct GRUB font names in both preview and encoded `.pf2` files.
+
 ## [0.1.4] - 2026-12-12
 
 ### Fixed
